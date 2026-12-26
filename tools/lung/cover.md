@@ -1,0 +1,5 @@
+# Lung research illustration
+
+The built-in imagegen tool created [the cover](https://opentoken2.vercel.app/assets/egfr-lungs.webp) with the prompt below. The image is decorative and has no patient data. It was encoded at 900 × 900 pixels in WebP.
+
+> Square scientific editorial cover art. A pair of luminous human lungs, front view, made of thousands of tiny radiant ultramarine, icy blue and turquoise points of light and delicate branching, coral-pink bronchi, on a deep midnight navy background. Anatomically recognizable, suspended in space, breathtaking depth and detail, like a long-exposure photograph of intricate fiber optic sculpture. Light radiates from fine branching filaments within the translucent point cloud, a few drifting sparks at the edges. Emphasize the organic, dimensional asymmetry of real lungs with an elegant negative space between them. Center the pair as one subject filling 84% of the square, tips and bases fully in frame. Short trachea leads out of top edge. No body, text, labels, frame, symbols, interface, scan markings or lesions.

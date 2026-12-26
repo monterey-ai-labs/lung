@@ -28,7 +28,7 @@ node tools/lung/find.mjs                                 # finds every open pape
 node tools/lung/corpus.mjs > .local/lung/corpus.log      # downloads the other papers
 ```
 
-`source.mjs` reads the one table used from each study, leaves out the columns about patients, and compares an AI model’s count with the table. The model gets the instructions in `review.txt`. `triage.mjs` sorts the other papers by what they mention. The part that calls the model on OpenToken’s own account isn’t here.
+`source.mjs` reads the one table used from each study, leaves out the columns about patients, and compares an AI model’s count with the table. The model gets the instructions in `review.txt`. `triage.mjs` sorts the other papers by what they mention. `scan.mjs` and `service.py` are how OpenToken repeats the search every morning. They need its database, so they won’t run from here. The part that calls the model isn’t included.
 
 ## Sources
 

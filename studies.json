@@ -1,0 +1,122 @@
+[
+ {
+  "pmc": "11323489",
+  "pmid": "39143560",
+  "id": "Tab5",
+  "title": "Wu et al.",
+  "year": 2024,
+  "table": "Table 5",
+  "outcomes": [
+   {
+    "therapy": "Afatinib",
+    "PR": 0,
+    "SD": 2,
+    "PD": 0
+   },
+   {
+    "therapy": "Almonertinib",
+    "PR": 0,
+    "SD": 1,
+    "PD": 0
+   }
+  ],
+  "observations": 3
+ },
+ {
+  "pmc": "8700411",
+  "pmid": "34944068",
+  "id": "cells-10-03561-t001",
+  "title": "Kobayashi et al.",
+  "year": 2021,
+  "table": "Table 1",
+  "outcomes": [
+   {
+    "therapy": "Osimertinib",
+    "PR": 0,
+    "SD": 0,
+    "PD": 1
+   }
+  ],
+  "observations": 1
+ },
+ {
+  "pmc": "9679652",
+  "pmid": "36425568",
+  "id": "T2",
+  "title": "Yang et al.",
+  "year": 2022,
+  "table": "Table 2",
+  "outcomes": [
+   {
+    "therapy": "Almonertinib",
+    "PR": 0,
+    "SD": 0,
+    "PD": 1
+   },
+   {
+    "therapy": "Osimertinib",
+    "PR": 2,
+    "SD": 1,
+    "PD": 0
+   }
+  ],
+  "observations": 4
+ },
+ {
+  "pmc": "7400778",
+  "pmid": "32412152",
+  "id": "mol212710-tbl-0002",
+  "title": "Qin et al.",
+  "year": 2020,
+  "table": "Table 2",
+  "outcomes": [
+   {
+    "therapy": "1st‐gen TKIs",
+    "PR": 0,
+    "SD": 0,
+    "PD": 3
+   },
+   {
+    "therapy": "Osimertinib",
+    "PR": 0,
+    "SD": 0,
+    "PD": 1
+   }
+  ],
+  "observations": 4
+ },
+ {
+  "pmc": "5507146",
+  "pmid": "28717642",
+  "id": "TB4",
+  "title": "Wu et al.",
+  "year": 2017,
+  "table": "Table 4",
+  "outcomes": [
+   {
+    "therapy": "EGFR-TKI response",
+    "PR": 0,
+    "SD": 0,
+    "PD": 1
+   }
+  ],
+  "observations": 1
+ },
+ {
+  "pmc": "4467419",
+  "pmid": "25760241",
+  "id": "T2",
+  "title": "Tsigelny et al.",
+  "year": 2015,
+  "table": "Table 2",
+  "outcomes": [
+   {
+    "therapy": "Cetuximab + erlotinib",
+    "PR": 1,
+    "SD": 0,
+    "PD": 0
+   }
+  ],
+  "observations": 1
+ }
+]

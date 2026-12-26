@@ -1,7 +1,27 @@
 # what helped with this rare lung cancer?
 
-I want to find every published case of this exact exon 20 variant and see which treatments helped.
+Every published result we’ve checked for lung cancer with the EGFR D770delinsGY mutation: which treatments shrank tumors and which didn’t.
 
-**[See it on OpenToken](https://opentoken2.vercel.app/p/lung)**
+**[Open it](https://opentoken-projects.vercel.app/lung/)** · **[On OpenToken](https://opentoken2.vercel.app/p/lung)**
 
-There’s no code here yet. The first pull request decides what people open on OpenToken. Fork it, change something and open a pull request. If it works in the browser, it merges by itself and is live a couple of minutes later. More in [AGENTS.md](AGENTS.md).
+Want to change something? Fork it and open a pull request. If it works in the browser, it merges by itself and is live a couple of minutes later. More in [AGENTS.md](AGENTS.md).
+
+This is the chart from the post. It’s a snapshot from 25 December 2026 with 14 treatment results from 6 published studies. One person can have several results, and the studies are too small to rank treatments. This isn’t medical advice.
+
+## Where things are
+
+Plain JavaScript. No build step.
+
+| | |
+|---|---|
+| `app.js` | the chart, the treatments and the studies |
+| `studies.json` | the counts from each study’s table, with its PubMed links |
+
+To add a study, link the exact table and count each table once. Only use published results. Never add anything about a person that isn’t in the paper.
+
+## Sources
+
+The code is MIT.
+
+- Results: tables in the six papers listed in `studies.json`, read on [PubMed Central](https://pmc.ncbi.nlm.nih.gov). The papers belong to their authors and publishers.
+- `lib/`: [Preact](https://preactjs.com), MIT. The icons in `icons.js` are from [Lucide](https://lucide.dev), ISC.

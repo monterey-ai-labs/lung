@@ -1,0 +1,492 @@
+:root {
+  color-scheme: light;
+}
+body {
+  margin: 0;
+  background: #fff;
+}
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+  font-family: system-ui, sans-serif;
+}
+button {
+  font: inherit;
+  border: 0;
+  background: none;
+  padding: 0;
+  color: inherit;
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+.evBox {
+  container: evidence / inline-size;
+  color: #162032;
+  font-size: 14px;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  font-variant-numeric: tabular-nums;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  --ev-blue: #184edb;
+}
+.evBox b,
+.evBox strong {
+  font-weight: 640;
+}
+.evBox button {
+  font: inherit;
+}
+.evBox a {
+  color: var(--ev-blue, #184edb);
+  font-weight: 590;
+  display: inline-flex;
+  gap: 2px;
+  align-items: center;
+}
+.evBox a:hover,
+.evBox summary:hover {
+  text-decoration: underline;
+}
+.evHero {
+  border-radius: 15px;
+  background:
+    radial-gradient(ellipse at 14% 120%, #132d5a 0%, transparent 65%),
+    linear-gradient(105deg, #080f2e, #02041f 70%);
+  color: white;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  --ev-pad: clamp(16px, 4.4cqw, 34px);
+}
+.evLead {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: min(39cqw, 310px);
+}
+.evLead img {
+  position: absolute;
+  right: 6%;
+  inset-block-start: 0;
+  width: min(42%, 310px);
+  height: auto;
+  pointer-events: none;
+  z-index: -1;
+  mix-blend-mode: lighten;
+  mask-image: linear-gradient(black 78%, transparent 100%);
+}
+.evHeadline {
+  padding: var(--ev-pad) var(--ev-pad) 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.evHeadline span {
+  color: #c5d4ef;
+  font-size: clamp(13px, 2.5cqw, 17px);
+  margin-top: 3px;
+}
+.evHeadline span:first-child {
+  color: #a8d6ff;
+  font-size: clamp(11px, 2.1cqw, 14px);
+  font-weight: 550;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+.evHeadline strong {
+  font-size: clamp(57px, 12.5cqw, 94px);
+  line-height: 1;
+  margin: clamp(9px, 2.2cqw, 18px) 0 2px;
+  font-weight: 630;
+  letter-spacing: -0.075em;
+}
+.evHeadline b {
+  font-size: clamp(17px, 4.05cqw, 30px);
+  line-height: 1.13;
+  letter-spacing: -0.045em;
+  font-weight: 590;
+}
+.evHeadline button {
+  font-size: clamp(12px, 2.15cqw, 14px);
+  font-weight: 565;
+  background: #ffffff11;
+  padding: 8px 13px;
+  min-height: 34px;
+  border: 1px solid #ffffff40;
+  border-radius: 22px;
+  margin-top: clamp(12px, 2.6cqw, 24px);
+  gap: 7px;
+}
+.evHeadline button:is(:hover, [aria-expanded="true"]) {
+  background: #ffffff26;
+}
+.evHero button:focus-visible {
+  outline-color: #fff;
+}
+.evBreakdown {
+  padding: clamp(14px, 2.8cqw, 24px) var(--ev-pad) 10px;
+  background: linear-gradient(transparent, #050b23a6);
+}
+.evStrip,
+.evStrip > div {
+  display: flex;
+  gap: clamp(3px, 0.68cqw, 6px);
+}
+.evStrip i {
+  background: var(--ink);
+  height: clamp(7px, 1.65cqw, 12px);
+  flex: 1;
+  border-radius: 3px;
+}
+.evPR {
+  --ink: #52e7be;
+  --text: #00664f;
+  --fill: #dcf8ee;
+}
+.evSD {
+  --ink: #80b6ff;
+  --text: #204e99;
+  --fill: #e3efff;
+}
+.evPD {
+  --ink: #ff968e;
+  --text: #9b3636;
+  --fill: #ffebe8;
+}
+.evStrip > div {
+  transition: opacity 0.2s;
+}
+.evStrip[data-focus="PR"] > div:not(.evPR),
+.evStrip[data-focus="PD"] > div:not(.evPD),
+.evStrip[data-focus="SD"] > div:not(.evSD) {
+  opacity: 0.3;
+}
+.evLegend {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+.evLegend button {
+  font-size: clamp(12.5px, 2.5cqw, 16px);
+  gap: 5px;
+  min-height: 43px;
+  letter-spacing: -0.016em;
+  color: #e8efff;
+}
+.evLegend b {
+  font-size: 1.12em;
+  color: #fff;
+}
+.evLegend i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 2px;
+  background: var(--ink);
+}
+.evLegend svg {
+  opacity: 0.58;
+}
+.evLegend button:is(:hover, [aria-expanded="true"]),
+.evLegend button:is(:hover, [aria-expanded="true"]) b {
+  color: var(--ink);
+}
+.evLegend button[aria-expanded="true"] svg {
+  transform: rotate(90deg);
+}
+.evBody {
+  padding-bottom: 12px;
+}
+.evBody p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #596578;
+  margin: 6px 0 0;
+}
+.evBody .evCaution {
+  margin: 11px 0 0;
+  text-wrap: pretty;
+}
+.evSteps {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 9px 0 0;
+}
+.evSteps button {
+  padding: 6px 0;
+  text-align: left;
+  gap: 8px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  font-size: clamp(12px, 2.13cqw, 14px);
+  line-height: 1.35;
+}
+.evSteps button > span {
+  background: #dcf8ee;
+  color: #058662;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  flex: none;
+}
+.evSteps button > span svg {
+  stroke-width: 2.75;
+}
+.evSteps button > svg {
+  margin: 3px 0 0 -4px;
+  color: #8492a5;
+}
+.evSteps small {
+  display: block;
+  font-size: 12px;
+  margin-top: 2px;
+  color: #647187;
+}
+.evBody button:is(:hover, [aria-expanded="true"]) {
+  color: var(--ev-blue);
+}
+.evBody button[aria-expanded="true"] > svg:last-child,
+.evPaper[open] summary svg {
+  transform: rotate(180deg);
+}
+.evPanel {
+  background: #f5f7fa;
+  border: 1px solid #e9edf3;
+  padding: 15px;
+  border-radius: 13px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.evPanel > b {
+  font-size: 15px;
+  letter-spacing: -0.03em;
+}
+.evTreatment,
+.evPaper,
+.evMethod {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid #dee5ee;
+}
+.evTreatment {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px;
+  align-items: center;
+  font-size: 13px;
+}
+.evTags,
+.evObservation > div,
+.evLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.evLinks {
+  grid-column: 1/-1;
+  gap: 8px 15px;
+  margin-top: 8px;
+  font-size: 12px;
+}
+.evTreatment .evLinks {
+  margin-top: 0;
+}
+.evTreatment p {
+  grid-column: 1/-1;
+  margin-top: 3px;
+}
+.evBadge {
+  color: var(--text);
+  background: var(--fill);
+  font-size: 12px;
+  font-weight: 575;
+  border-radius: 5px;
+  padding: 3px 7px;
+}
+.evLinks a {
+  min-height: 22px;
+}
+.evBox summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 590;
+}
+.evPaper summary,
+.evPaper summary span,
+.evSource,
+.evObservation {
+  display: flex;
+  justify-content: space-between;
+  gap: 7px;
+  align-items: center;
+}
+.evPaper summary::-webkit-details-marker {
+  display: none;
+}
+.evPaper summary span + span {
+  color: #637084;
+  font-size: 12px;
+}
+.evStudy {
+  padding: 13px 0 4px;
+  font-size: 13px;
+}
+.evObservation {
+  margin-top: 8px;
+}
+.evObservation > div {
+  justify-content: flex-end;
+}
+@container evidence (max-width:560px) {
+  .evSteps button {
+    flex-direction: column;
+    gap: 5px;
+    position: relative;
+    flex: 1;
+  }
+  .evSteps button > svg {
+    display: none;
+  }
+  .evSteps button:not(:last-child):after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    background: #d7e2ec;
+    left: 27px;
+    right: 0;
+    top: 16px;
+  }
+  .evTreatment {
+    display: block;
+  }
+  .evTags,
+  .evTreatment .evLinks {
+    margin-top: 6px;
+  }
+  .evLegend svg {
+    display: none;
+  }
+  .evLead img {
+    right: 3%;
+    width: 44%;
+    mask-image: linear-gradient(black 84%, transparent 100%);
+  }
+  .evHeadline button {
+    padding: 6px 11px;
+  }
+  .evLegend button {
+    gap: 4px;
+  }
+  .evSteps small {
+    font-size: 11.5px;
+  }
+  .evBody p {
+    font-size: 12.5px;
+  }
+}
+@container evidence (max-width:400px) {
+  .evHeadline {
+    padding-bottom: 2px;
+  }
+  .evLegend button {
+    font-size: 12px;
+  }
+  .evLegend i {
+    width: 6px;
+    height: 6px;
+  }
+  .evSteps button {
+    font-size: 11.5px;
+  }
+  .evObservation {
+    display: block;
+  }
+  .evObservation > div {
+    justify-content: start;
+    margin-top: 6px;
+  }
+  .evPanel {
+    padding: 12px;
+  }
+  .evHeadline span:first-child {
+    gap: 3px;
+  }
+}
+@container evidence (max-width:345px) {
+  .evLegend i {
+    display: none;
+  }
+  .evLegend b {
+    color: var(--ink);
+  }
+  .evSteps button {
+    font-size: 11px;
+  }
+  .evBreakdown {
+    padding-bottom: 4px;
+  }
+  .evHeadline b {
+    font-size: 15px;
+  }
+  .evHeadline span:first-child {
+    font-size: 10px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .evLead img {
+    animation: evLight 7s ease-in-out infinite;
+  }
+  .evStrip {
+    animation: evReveal 0.68s cubic-bezier(0.27, 0.74, 0.34, 1) both;
+  }
+  .evHeadline strong,
+  .evPanel {
+    animation: evAppear 0.28s ease-out;
+  }
+}
+@keyframes evReveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes evAppear {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@keyframes evLight {
+  0%,
+  100% {
+    filter: brightness(0.94);
+  }
+  42% {
+    filter: brightness(1.14);
+  }
+}
+@keyframes evPulse {
+  50% {
+    box-shadow: 0 0 0 4px #0b936724;
+  }
+}
+.evBox {
+  font-family: system-ui, sans-serif;
+}
+.evBox button {
+  display: inline-flex;
+  align-items: center;
+}

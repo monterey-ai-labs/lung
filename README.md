@@ -16,8 +16,19 @@ Plain JavaScript. No build step.
 |---|---|
 | `app.js` | the chart, the treatments and the studies |
 | `studies.json` | the counts from each study’s table, with its PubMed links |
+| `tools/lung/` | the scripts that find the papers and check their tables |
 
 To add a study, link the exact table and count each table once. Only use published results. Never add anything about a person that isn’t in the paper.
+
+## Check the papers yourself
+
+```sh
+npm install htmlparser2@10 domutils@3
+node tools/lung/find.mjs                                 # finds every open paper and rechecks the six tables
+node tools/lung/corpus.mjs > .local/lung/corpus.log      # downloads the other papers
+```
+
+`source.mjs` reads the one table used from each study, leaves out the columns about patients, and compares an AI model’s count with the table. The model gets the instructions in `review.txt`. `triage.mjs` sorts the other papers by what they mention. The part that calls the model on OpenToken’s own account isn’t here.
 
 ## Sources
 
